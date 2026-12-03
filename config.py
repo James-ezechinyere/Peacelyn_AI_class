@@ -41,3 +41,11 @@ GRADE_WORKSPACES = {
         "placeholder": "Enter a research topic, essay thesis, or complex analytical question..."
     }
 }
+
+EXAM_CLASSES = {
+    "JS1 (Grade 7)": {"level": "Junior Secondary", "duration_mins": 20},
+    "JS2 (Grade 8)": {"level": "Junior Secondary", "duration_mins": 20},
+    "JS3 (Grade 9)": {"level": "Junior Secondary", "duration_mins": 20},
+    "SS1 (Grade 10)": {"level": "Senior Secondary", "duration_mins": 20},
+    "SS2 (Grade 11)": {"level": "Senior Secondary", "duration_mins": 20},
+}
